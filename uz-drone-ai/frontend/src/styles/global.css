@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Segoe UI, Arial, sans-serif; background: #050816; color: #d7f9ff; }
+.glass-panel { background: linear-gradient(135deg, rgba(11,18,32,.82), rgba(5,8,22,.7)); border: 1px solid rgba(34,211,238,.18); backdrop-filter: blur(18px); box-shadow: 0 22px 80px rgba(0,0,0,.45), inset 0 0 34px rgba(57,255,136,.04); }
+.cyber-grid { background-image: linear-gradient(rgba(34,211,238,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(34,211,238,.08) 1px, transparent 1px), radial-gradient(circle at 50% 20%, rgba(34,211,238,.25), transparent 35%); background-size: 42px 42px, 42px 42px, 100% 100%; }
+.neon-title { text-shadow: 0 0 18px rgba(34,211,238,.8), 0 0 54px rgba(57,255,136,.38); }
+.scanline::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent, rgba(57,255,136,.14), transparent); height: 22%; animation: scan 2.8s linear infinite; }
+@keyframes scan { from { transform: translateY(-120%); } to { transform: translateY(520%); } }
+.tactical-card { @apply glass-panel rounded-2xl; }
+.leaflet-container { height: 100%; width: 100%; background: #07101d; filter: saturate(.75) hue-rotate(125deg) brightness(.75); }
